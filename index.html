@@ -1,1 +1,93 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>課題リマインダー</title>
 
+    <!-- CSSを読み込む -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <div class="header">
+        <h1>📚 課題リマインダー</h1>
+
+        <span class="badge show">
+            期限間近
+        </span>
+    </div>
+
+    <div class="section">
+
+        <div class="section-title">
+            課題追加
+        </div>
+
+        <div class="form-row">
+            <input placeholder="課題名">
+            <input type="date">
+        </div>
+
+        <div class="form-row full">
+            <textarea placeholder="メモ"></textarea>
+        </div>
+
+        <button class="btn-add">
+            追加
+        </button>
+
+    </div>
+
+    <div class="section">
+
+        <div class="section-title">
+            課題一覧
+        </div>
+
+        <div class="task-list">
+
+            <div class="task-item urgent">
+
+                <div>
+
+                    <div class="task-title">
+                        レポート提出
+                    </div>
+
+                    <div class="task-meta">
+                        締切：7/5
+                    </div>
+
+                    <div class="task-memo">
+                        Wordで提出
+                    </div>
+
+                </div>
+
+                <div class="remaining danger">
+                    あと2日
+                </div>
+
+                <div class="task-actions">
+                    <button class="btn-done">
+                        完了
+                    </button>
+
+                    <button class="btn-del">
+                        ✕
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
